@@ -1,11 +1,21 @@
-# 🦅 Eagle Eye — AI Public Safety & Pre-Violence Tension System
+<p align="center">
+  <img src="docs/assets/logo.png" alt="Eagle Eye Logo" width="220" />
+</p>
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.109%2B-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-CUDA%2012.1-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![YOLOv11](https://img.shields.io/badge/YOLO-v11n%20%7C%20v8n--pose-00FFFF?logo=ultralytics&logoColor=black)](https://github.com/ultralytics/ultralytics)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+<h1 align="center">🦅 Eagle Eye — AI Public Safety System</h1>
+
+<p align="center">
+  <b>Real-Time Violence & Pre-Violence Tension Detection Platform</b>
+</p>
+
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-0.109%2B-009688?logo=fastapi&logoColor=white" alt="FastAPI"></a>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black" alt="React"></a>
+  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-CUDA%2012.1-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch"></a>
+  <a href="https://github.com/ultralytics/ultralytics"><img src="https://img.shields.io/badge/YOLO-v11n%20%7C%20v8n--pose-00FFFF?logo=ultralytics&logoColor=black" alt="YOLO"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
+</p>
 
 > **From Reaction to Prevention:** Eagle Eye is an edge-ready, multi-modal AI surveillance platform that detects **pre-violence tension up to 30 seconds before physical escalation occurs** using real-time skeleton pose estimation, spatial proximity scoring, and neural object tracking.
 
