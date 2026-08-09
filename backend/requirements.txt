@@ -1,0 +1,23 @@
+# Eagle Eye - Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core ML
+ultralytics==8.3.0          # YOLO11n + YOLOv8-pose (one package)
+torch>=2.0.0                # PyTorch (install CUDA version separately)
+torchvision>=0.15.0
+
+# Computer Vision
+opencv-python==4.10.0.84    # Frame processing, drawing
+numpy>=1.24.0
+
+# API Server
+fastapi==0.115.0
+uvicorn[standard]==0.30.0   # ASGI server with WebSocket support
+websockets>=12.0
+
+# Utilities
+python-dotenv==1.0.0
+loguru==0.7.2               # Better logging
+
+# Optional: for Colab training
+# google-colab             # Already available in Colab
