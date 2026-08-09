@@ -151,6 +151,26 @@ cd backend
 pip install -r requirements.txt
 ```
 
+#### 📥 Download Pre-Trained Model Weights (v1.0.0 Release)
+Pre-trained model weights are hosted on the official [Eagle Eye v1.0.0 Release Page](https://github.com/pratik-aher-01/Eagle-Eye/releases/tag/v1.0.0). Download the weights below and place them into `backend/models/`:
+
+| Model File | Description | Download Link |
+| :--- | :--- | :--- |
+| **`weapon_yolo.pt`** | Custom Fine-Tuned Weapon & Threat Detector | [📥 Download (5.2 MB)](https://github.com/pratik-aher-01/Eagle-Eye/releases/download/v1.0.0/weapon_yolo.pt) |
+| **`yolo11n.pt`** | YOLOv11 Base Person & Violence Detector | [📥 Download (5.4 MB)](https://github.com/pratik-aher-01/Eagle-Eye/releases/download/v1.0.0/yolo11n.pt) |
+| **`yolov8n-pose.pt`** | YOLOv8 Skeleton Pose Estimator | [📥 Download (6.5 MB)](https://github.com/pratik-aher-01/Eagle-Eye/releases/download/v1.0.0/yolov8n-pose.pt) |
+
+*Or download automatically via terminal:*
+```bash
+# Navigate to backend models directory
+cd backend/models
+
+# Download weights directly from GitHub Release v1.0.0
+curl -L -O https://github.com/pratik-aher-01/Eagle-Eye/releases/download/v1.0.0/weapon_yolo.pt
+curl -L -O https://github.com/pratik-aher-01/Eagle-Eye/releases/download/v1.0.0/yolo11n.pt
+curl -L -O https://github.com/pratik-aher-01/Eagle-Eye/releases/download/v1.0.0/yolov8n-pose.pt
+```
+
 #### Configure Camera Stream & Alerts
 Edit `backend/config.py` to set up your video feed (RTSP stream, local webcam index `0`, or IP Webcam URL):
 
