@@ -3,7 +3,7 @@ Eagle Eye — Knife Fine-tuning
 Downloads knife dataset and merges with existing combined_weapons,
 then retrains to improve knife detection.
 
-Run: python train_knife.py
+Set ROBOFLOW_API_KEY in your environment, then run python train_knife.py.
 """
 
 import os
@@ -11,8 +11,6 @@ import shutil
 import yaml
 from pathlib import Path
 from ultralytics import YOLO
-
-API_KEY = "lQvbs1GIj9Q4ZGl6ZPgM"
 
 DST      = Path("datasets/weapons_with_knife")
 RUNS_DIR = Path("runs/knife_finetune")
@@ -31,7 +29,10 @@ def download():
         os.system("pip install roboflow")
         from roboflow import Roboflow
 
-    rf      = Roboflow(api_key=API_KEY)
+    api_key = os.environ.get("ROBOFLOW_API_KEY", "").strip()
+    if not api_key:
+        raise SystemExit("Set ROBOFLOW_API_KEY before downloading the knife dataset.")
+    rf      = Roboflow(api_key=api_key)
     project = rf.workspace("deneme-4d02h").project("bicak-el-dahil")
     version = project.version(1)
     version.download("yolov8", location="datasets/knife_roboflow")
